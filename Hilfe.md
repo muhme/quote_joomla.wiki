@@ -11,4 +11,29 @@ Das Joomla-Modul unterstützt die Joomla-Versionen 3, 4 und 5. Für die Installa
 ## Apassung der Darstellung
 ## Einschränkungen und Fehlerbehandlung
 ## Beispiele im Internet
+
+
 ## Fehler oder Erweiterungen
+<details>
+  <summary>Error: Failed to fetch (refused to connect)</summary>
+Eine Fehlermeldung wie z.B.
+
+```
+Error: Failed to fetch "https://api.zitat-service.de/v1/quote_html?contentOnly=true&language=de"
+```
+
+Bitte in der JavaScript-Console des Browsers überprüfen. Wenn dort folgendes zu finden ist:
+
+```
+zitatservice.js:32 Refused to connect to 'https://api.zitat-service.de/v1/quote_html?contentOnly=true&language=de' because it violates the document's Content Security Policy.
+```
+
+Dann muss die [CSP](https://content-security-policy.com/) (Content Security Policy) Konfiguration der Website um `connect-src` für die API ergänzt werden, um von dort die Zitate zu holen. Zum Beispiel in einer Apache-Konfiguration:
+
+```
+# CSP
+Header set Content-Security-Policy "connect-src 'self' api.zitat-service.de;"
+```
+
+Alternativ kann für das Modul die Abfragenethode von `Asynchron mit JavaScript im Web-Browser` auf `Aus Joomla` umgestellt werden. 
+</details>
