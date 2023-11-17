@@ -36,16 +36,32 @@ Bei der Sprache für das Zitat gibt es die Wahlmöglichkeiten:
 
 Die Zitate sind verlinkt und wenn vorhanden auch der Autor und die Quelle. Diese Links öffnen sich im gleichen Browserfenster/Tab. Wenn sich die Links in einem anderen Browserfenster/Tab öffnen sollen, dann ist ein Name, wie z.B. `quote_links` in `Vorgabe für HTML-Links` einzutragen.
 
-Mit der `Abfragemethode` wird eingestellt, wie das Zitat geholt wird. Die empfohlende Abfragemethode ist `Asynchron mit JavaScript im Web-Browser`. Der Seitenaufbau wird beschleunigt indem das Zitat parallel zum Seitenaufbau geholt wird.
+Mit der `Abfragemethode` wird eingestellt, wie das Zitat geholt wird. Die empfohlende Abfragemethode ist `Asynchron mit JavaScript im Web-Browser`. Der Seitenaufbau wird beschleunigt indem das Zitat parallel zum Seitenaufbau geholt wird. Bei der Abfragemethode `Aus Joomla` wird das Zitat zusammen mit dem Seitenaufbau geholt. Ein Vorteil ist hier, dass damit das Modul mehrfach auf einer Seite eingebunden werden kann. 
 
 Da bei der asynchronen Abfragemethode das Zitat geholt wird nachdem die Seite schon aufgebaut wurde können nachfolgende Module springen. Das Modul sollte daher das letzte in einer Reihe sein (damit nach unten Platz ist) oder ein horizontaler Platz freigehalten werden. Die minimale Höhe des Moduls kann mit dem Parameter `Höhe` angegeben werden, wenn keine eigenes CSS existiert. Die Höhe kann z.B. mit `20ex` oder `200px` angegeben werden. Zum Testen der Höhe ist die Kategorie `WebDesignTest` gut geeignet da sie die kürzesten und längsten Zitate enthält.
 
 ## Apassung der Darstellung
-## Einschränkungen und Fehlerbehandlung
+
+Die Darstellung des Zitats kann per Cascading Style Sheets (CSS) angepasst werden. Das DIV-Element der Klasse `quote` umschließt das gesamte Zitat, hier kannst Du z.B. einen Rahmen setzen. Enthalten sind zwei DIV-Elemente der Klassen `quotation` für das Zitat und `source` für den Autor und die Quelle. Das folgende Beispiel, entfernt die Standard-Link-Dekoration (unterstrichen), setzt das Zitat in schwarzer Schrift und größer als normal. Die Quelle (ob mit oder ohne Link) wird dann grau dargestellt:
+
+```CSS
+div.quote * a {
+  text-decoration:none;
+  color: black;
+  font-size: larger;
+}
+div.quote div.source, div.quote div.source a {
+  color: gray;
+}
+```
+
 ## Beispiele im Internet
 
+Englische Zitate, koloriert im Stil der Website (Stand: 17. November 2023) von [digitalflem.com](https://www.digitalflem.com/):
 
-## Fehler oder Erweiterungen
+![joomla_sample-39b1cb0121dd635b7db483e63ef798c7ea1d2826652ca39a939f5d5670d3e5d6](https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1)
+
+## Fehlersituationen
 
 <details>
   <summary>404 No quote found for given parameters</summary>
@@ -79,5 +95,19 @@ Dann muss die [CSP](https://content-security-policy.com/) (Content Security Poli
 Header set Content-Security-Policy "connect-src 'self' api.zitat-service.de;"
 ```
 
-Alternativ kann für das Modul die Abfragenethode von `Asynchron mit JavaScript im Web-Browser` auf `Aus Joomla` umgestellt werden. 
+Alternativ kann für das Modul die Abfragemethode von `Asynchron mit JavaScript im Web-Browser` auf `Aus Joomla` umgestellt werden. 
 </details>
+
+<details>
+  <summary>RuntimeException Connection timed out</summary>
+Für den Abruf der Zitate sind maximal drei Sekunden vorgesehen. Bei einer Zeitüberschreitung kommt es zu einer Fehlermeldung, wie z.B.
+```
+RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat-service.de/v1/quote_html?contentOnly=true"
+```
+Das könnte bei einer sehr schlechten Netzwerkverbindung vorkommen. Falls der Service wirklich nicht erreichbar ist, dann bitte ein Ticket erstellen.
+</details>
+
+## Tickets
+
+Wenn Du einen Fehler entdeckt hast oder Dir eine Erweiterung wünschst,
+dann erstelle bitte ein GitHub [Ticket](https://github.com/muhme/quote_joomla/issues).
