@@ -15,7 +15,8 @@ Wie bei jedem neu installierten Joomla-Modul ist eine erste Konfiguration nötig
 2. Status: `Veröffentlicht`
 3. Menüzuweisung: (typischerweise) `Auf allen Seiten`
 
-:bulb: Für die Felder des Moduls können kurze Hinweise mit `Inline-Hilfe umschalten` eingeblendet werden.
+> [!TIP]
+> Kurze Hinweise an den Eingabefeldern werden mit `Inline-Hilfe umschalten` eingeblendet.
 
 ### Modul-Parameter
 Mit den Basisoptionen des Moduls ist es möglich die angezeigten Zitate:
@@ -23,13 +24,13 @@ Mit den Basisoptionen des Moduls ist es möglich die angezeigten Zitate:
 * eine `Kategorie` (z.B. Fussball) oder
 * einen `Benutzer` einzuschränken.
 
-Benutzer sind hierbei die Login-Namen der Mitglieder, die die Zitate erstellt haben.
+Benutzer sind hierbei die Login-Namen der Mitglieder, die die Zitate erstellt haben. Damit können z.B. nur selbst eingestellte Zitate gewählt werden.
 
 Die Auswahl `*` steht jeweils für alle Zitate.
 
 Bei der Sprache des Zitates gibt es drei grundlegende Wahlmöglichkeiten.
-* Eine konkreten Sprache, wie z.B. `Deutsch`.
-* `frontend` – für Zitate, in der von Joomla verwendeten Sprache. Wenn die Sprache nicht unterstützt ist, dann wird Englisch genommen.
+* `Deutsch` – als Beispiel für eine konkrete Sprache.
+* `frontend` – für Zitate, in der von Joomla verwendeten Sprache. Wenn eine Sprache nicht unterstützt ist, dann wird Englisch genommen.
 * `all` – um Zitate aus allen Sprachen anzuzeigen.
 
 ### Erweiterte Modul-Parameter
@@ -38,15 +39,18 @@ Der Reiter `Erweitert` ermöglicht zusätzliche Anpassungen.
 
 Die Zitate sind verlinkt und wenn vorhanden, dann sind auch der Autor und die Quelle verlinkt. Diese Links öffnen sich im gleichen Browserfenster/Tab. Wenn sich die Links in einem anderen Browserfenster/Tab öffnen sollen, dann ist ein Name, wie z.B. `quote_links` in `Vorgabe für HTML-Links` einzutragen.
 
-Mit der `Abfragemethode` wird eingestellt, wie das Zitat geholt wird. Die empfohlende Abfragemethode ist `Asynchron mit JavaScript im Web-Browser`. Das Zitat wird parallel zum Seitenaufbau geholt und damit der Seitenaufbau beschleunigt. Bei der Abfragemethode `Aus Joomla` wird das Zitat zusammen mit dem Seitenaufbau geholt. Ein Vorteil ist hier, dass damit das Modul mehrfach auf einer Seite eingebunden werden kann. 
+Mit der `Abfragemethode` wird eingestellt, wie das Zitat geholt wird. Die empfohlende Abfragemethode ist `Asynchron mit JavaScript im Web-Browser`. Das Zitat wird parallel zum Seitenaufbau geholt und der Seitenaufbau beschleunigt. Bei der Abfragemethode `Aus Joomla` wird das Zitat zusammen mit dem Seitenaufbau geholt. Ein Vorteil ist hier, dass damit das Modul mehrfach auf einer Seite eingebunden werden kann. 
 
-Da bei der asynchronen Abfragemethode das Zitat geholt wird, nachdem die Seite schon aufgebaut wurde, können nachfolgende Module springen. Das Modul sollte daher das letzte Modul in einer Reihe sein (damit nach unten Platz ist) oder ein horizontaler Platz freigehalten werden. Die minimale Höhe des Moduls kann mit dem Parameter `Höhe` angegeben werden. Eine minimale Höhe wird z.B. mit `20ex` oder `200px` angegeben. Zum Testen der Höhe ist die Kategorie `WebDesignTest` gut geeignet, da sie die kürzesten und längsten Zitate enthält.
+Da bei der asynchronen Abfragemethode das Zitat geholt wird, nachdem die Seite schon aufgebaut wurde, können nachfolgende Module _springen_. Das Modul sollte daher das letzte Modul in einer Reihe sein (damit nach unten Platz ist) oder ein horizontaler Platz freigehalten werden. Dazu kann die minimale Höhe des Moduls mit dem Parameter `Höhe` angegeben werden. Eine minimale Höhe wird z.B. mit `20ex` oder `200px` angegeben. Zum Testen der Höhe ist die Kategorie `WebDesignTest` gut geeignet, da sie die kürzesten und längsten Zitate enthält.
 
-:bulb: Oder das Modul ohne Rahmen mit genügend Platz nach unten platzieren, z.B. am Ende der Seite.
+> [!TIP]
+> Oder das Modul wird ohne Rahmen mit genügend Platz nach unten platziert, z.B. am Ende der Seite.
 
 ## Apassung der Darstellung
 
 Die Darstellung des Zitats kann per Cascading Style Sheets (CSS) angepasst werden. Das DIV-Element der Klasse `quote` umschließt das gesamte Zitat, hier kann z.B. ein Rahmen gesetzt werden. Enthalten sind zwei DIV-Elemente der Klassen `quotation` für das Zitat und `source` für den Autor und die Quelle. Das folgende Beispiel, entfernt die Standard-Link-Dekoration (unterstrichen), setzt das Zitat in schwarzer Schrift und größer als normal. Die Quelle (ob mit oder ohne Link) wird dann grau dargestellt:
+
+<img width="200" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/7d71022a-2ed3-448f-9f28-82034429701c">
 
 ```CSS
 div.quote * a {
@@ -58,6 +62,7 @@ div.quote div.source, div.quote div.source a {
   color: gray;
 }
 ```
+|
 
 ## Beispiele im Internet
 
@@ -65,20 +70,20 @@ Zitate in englischer Sprache, eingefärbt im Stil der Website auf [digitalflem.c
 
 ![joomla_sample-39b1cb0121dd635b7db483e63ef798c7ea1d2826652ca39a939f5d5670d3e5d6](https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1)
 
-(Stand: 17. November 2023)
+Stand: 17. November 2023
 
 ## Fehlersituationen
 
 <details>
   <summary>404 No quote found for given parameters</summary>
 
-Werden die Parameter ungünstig kombiniert, dann bleibt kein Zitat mehr übrig. Im folgenden Beispiel wurde die Sprache `Spanisch` und der Autor `Douglas Adams` konfiguriert. Aber es gibt kein Zitat in Spanisch von Douglas Adams:
+Werden die Parameter ungünstig kombiniert, dann bleibt zum Auswählen kein Zitat mehr übrig. Im folgenden Beispiel wurde die Sprache `Spanisch` und der Autor `Douglas Adams` konfiguriert. Aber es gibt eben kein Zitat in Spanisch von Douglas Adams:
 
 ``` 
 404 No quote found for given parameters: language=es (Spanish), authorId=345 (Douglas Adams). "https://api.zitat-service.de/v1/quote_html?contentOnly=true&V_2.0.1_5.0.0_S&language=es&authorId=345"
 ```
 
-Bitte die Parameter so wählen, dass noch Zitate gefunden werden.
+:point_right: Die Parameter so wählen, dass noch Zitate gefunden werden.
 </details>
 
 <details>
@@ -96,14 +101,15 @@ Bitte den Fehler in der JavaScript-Console des Browsers überprüfen. Wenn dort 
 zitatservice.js:32 Refused to connect to 'https://api.zitat-service.de/v1/quote_html?contentOnly=true&language=de' because it violates the document's Content Security Policy.
 ```
 
-Dann muss die [CSP](https://content-security-policy.com/) (Content Security Policy) Konfiguration der Website mit `connect-src` für die API ergänzt werden, um von dort die Zitate holen zu können. Zum Beispiel in einer Apache-Konfiguration:
+:point_right: Dann muss die [CSP](https://content-security-policy.com/) (Content Security Policy) Konfiguration der Website mit `connect-src` für die API ergänzt werden, um von dort die Zitate holen zu können. Zum Beispiel in einer Apache-Konfiguration:
 
 ```
 # CSP
 Header set Content-Security-Policy "connect-src 'self' api.zitat-service.de;"
 ```
 
-:bulb: Alternativ kann für das Modul die `Abfragemethode` auf `Aus Joomla` umgestellt werden. 
+> [!TIP]
+> Alternativ kann für das Modul die `Abfragemethode` auf `Aus Joomla` umgestellt werden.
 </details>
 
 <details>
@@ -113,9 +119,9 @@ Für den Abruf der Zitate sind maximal drei Sekunden vorgesehen. Bei einer Zeit�
 ```
 RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat-service.de/v1/quote_html?contentOnly=true"
 ```
-Das könnte bei einer sehr schlechten Netzwerkverbindung vorkommen. Falls der Service wirklich nicht erreichbar ist, dann bitte ein Ticket erstellen.
+:point_right: Das könnte bei einer sehr schlechten Netzwerkverbindung vorkommen. Falls der Service wirklich nicht erreichbar ist, dann bitte ein Ticket erstellen.
 </details>
 
 ## Tickets
 
-Gibt es einen Fehler oder ist eine Erweiterung gewünscht? Dann bitte ein GitHub [Ticket](https://github.com/muhme/quote_joomla/issues) erstellen.
+Gibt es einen Fehler oder ist eine Erweiterung gewünscht? Dann bitte ein GitHub [Ticket](https://github.com/muhme/quote_joomla/issues) erstellen. :+1:
