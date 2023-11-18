@@ -134,7 +134,7 @@ A maximum of three seconds is allowed for retrieving a quote. If the time is exc
 ```
 RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat-service.de/v1/quote_html?contentOnly=true"
 ```
-:point_right: This could occur with a very poor network connection. If the service is really unavailable, please create a ticket.
+:point_right: This could occur with a very poor network connection. If the service is really unavailable, please create an issue.
 
 ***
 
