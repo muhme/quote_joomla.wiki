@@ -56,6 +56,7 @@ The displayed quote can be styled using Cascading Style Sheets (CSS). The DIV el
 <img width="200" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/7d71022a-2ed3-448f-9f28-82034429701c">
 
 To do this, create a `New File` in the `CSS` directory of the used template:
+
 ```CSS
 div.quote * a {
   text-decoration: none;
@@ -65,6 +66,7 @@ div.quote * a {
 div.quote div.source, div.quote div.source a {
   color: gray;
 }
+```
 
 ## Examples on the Internet
 
@@ -86,6 +88,7 @@ As of: 17 November 2023
 ```
 
 :point_right: Select the parameters so that quotations are still found.
+</details>
 
 <details>
   <summary>Error: Failed to fetch (refused to connect)</summary>
