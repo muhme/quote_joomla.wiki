@@ -141,4 +141,4 @@ RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat
 
 ## Tickets
 
-Gibt es einen Fehler oder brauchen Sie eine Verbesserung? Bitte erstelle ein GitHub-Ticket. :+1:
+Ist ein Fehler vorhanden oder wird eine Verbesserung benötigt? Bitte erstelle ein GitHub-Ticket. :+1:
