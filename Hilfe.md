@@ -141,4 +141,4 @@ RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat
 
 ## Tickets
 
-Gibt es einen Fehler oder ist eine Erweiterung gewünscht? Dann bitte ein GitHub [Ticket](https://github.com/muhme/quote_joomla/issues) erstellen. :+1:
+Gibt es einen Fehler oder brauchen Sie eine Verbesserung? Bitte erstelle ein GitHub-Ticket. :+1:
