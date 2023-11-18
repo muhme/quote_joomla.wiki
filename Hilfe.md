@@ -52,6 +52,7 @@ Die Darstellung des Zitats kann per Cascading Style Sheets (CSS) angepasst werde
 
 <img width="200" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/7d71022a-2ed3-448f-9f28-82034429701c">
 
+Dazu im Verzeichnis `CSS` des genutzten Templates eine neue `Neue Datei` erstellen:
 ```CSS
 div.quote * a {
   text-decoration:none;
@@ -62,13 +63,12 @@ div.quote div.source, div.quote div.source a {
   color: gray;
 }
 ```
-|
 
 ## Beispiele im Internet
 
 Zitate in englischer Sprache, eingefärbt im Stil der Website auf [digitalflem.com](https://www.digitalflem.com/):
 
-![joomla_sample-39b1cb0121dd635b7db483e63ef798c7ea1d2826652ca39a939f5d5670d3e5d6](https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1)
+<img width="300" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1">
 
 Stand: 17. November 2023
 
