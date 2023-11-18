@@ -80,6 +80,8 @@ Stand: 17. November 2023
 <details>
   <summary>404 No quote found for given parameters</summary>
 
+***
+
 Werden die Parameter ungünstig kombiniert, dann bleibt zum Auswählen kein Zitat mehr übrig. Im folgenden Beispiel wurde die Sprache `Spanisch` und der Autor `Douglas Adams` konfiguriert. Es sind jedoch keine Zitate von Douglas Adams auf Spanisch gespeichert:
 
 ``` 
@@ -87,10 +89,15 @@ Werden die Parameter ungünstig kombiniert, dann bleibt zum Auswählen kein Zita
 ```
 
 :point_right: Die Parameter so wählen, dass noch Zitate gefunden werden.
+
+***
+
 </details>
 
 <details>
   <summary>Error: Failed to fetch (refused to connect)</summary>
+
+***
 
 Wenn [CSP](https://content-security-policy.com/) (Content Security Policy) aktiviert ist und eine Fehlermeldung auftritt, wie z.B.
 
@@ -113,16 +120,23 @@ Header set Content-Security-Policy "connect-src 'self' api.zitat-service.de;"
 
 :point_right: Alternativ kann für das Modul die `Abfragemethode` auf `Aus Joomla` umgestellt werden.
 
+***
+
 </details>
 
 <details>
   <summary>RuntimeException Connection timed out</summary>
+
+***
 
 Für den Abruf eines Zitates sind maximal drei Sekunden vorgesehen. Bei einer Zeitüberschreitung kommt es zu einer Fehlermeldung, wie z.B.
 ```
 RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat-service.de/v1/quote_html?contentOnly=true"
 ```
 :point_right: Das könnte bei einer sehr schlechten Netzwerkverbindung vorkommen. Falls der Service wirklich nicht erreichbar ist, dann bitte ein Ticket erstellen.
+
+***
+
 </details>
 
 ## Tickets
