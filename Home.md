@@ -29,7 +29,7 @@ With the basic options of the module, it is possible to limit the displayed quot
 
 Here, users are the login names of the members who created the quotes. This allows you to select the quotes you have created yourself, for example.
 
-The selection `*` represents all quotes.
+The selection * represents all authors, all categories, and all users.
 
 There are three fundamental choices for the language of the quote:
 * `English` – as an example of a specific language.
