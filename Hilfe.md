@@ -111,8 +111,8 @@ zitatservice.js:32 Refused to connect to 'https://api.zitat-service.de/v1/quote_
 Header set Content-Security-Policy "connect-src 'self' api.zitat-service.de;"
 ```
 
-> [!TIP]
-> Alternativ kann für das Modul die `Abfragemethode` auf `Aus Joomla` umgestellt werden.
+:point_right: Alternativ kann für das Modul die `Abfragemethode` auf `Aus Joomla` umgestellt werden.
+
 </details>
 
 <details>
