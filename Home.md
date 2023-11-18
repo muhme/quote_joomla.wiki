@@ -49,11 +49,11 @@ Since the asynchronous query method fetches the quote after the page has already
 > [!TIP]
 > Or the module is placed at the bottom of the page.
 
-## Customising the Display
+## Styling
 
 The displayed quote can be styled using Cascading Style Sheets (CSS). The DIV element of the `quote` class encloses the entire quote, where, for example, a border can be set. It contains two DIV elements of the classes `quotation` for the quote and `source` for the author and source. The following example removes the standard link decoration (underline), sets the quote in black font and larger than normal. The source (whether with or without a link) is then displayed in grey:
 
-<img width="200" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/7d71022a-2ed3-448f-9f28-82034429701c">
+<img width="200" alt="styling_en" src="https://github.com/muhme/quote_joomla/assets/25269712/becd74ea-4d2c-461a-9e85-249fba9fcc74">
 
 To do this, create a `New File` in the `CSS` directory of the used template:
 
@@ -81,6 +81,8 @@ As of: 17 November 2023
 <details>
   <summary>404 No quote found for given parameters</summary>
 
+***
+
   If the parameters are combined unfavorably, no quote remains available for selection. In the following example, the language `Spanish` and the author `Douglas Adams` were configured. However, there are no quotes from Douglas Adams stored in Spanish:
 
 ``` 
@@ -88,10 +90,15 @@ As of: 17 November 2023
 ```
 
 :point_right: Select the parameters so that quotations are still found.
+
+***
+
 </details>
 
 <details>
   <summary>Error: Failed to fetch (refused to connect)</summary>
+
+***
 
 If [CSP](https://content-security-policy.com/) (Content Security Policy) is enabled and an error message occurs, such as
 
@@ -112,18 +119,25 @@ zitatservice.js:32 Refused to connect to 'https://api.zitat-service.de/v1/quote_
 Header set Content-Security-Policy "connect-src 'self' api.zitat-service.de;"
 ```
 
-> [!TIP]
-> Alternatively, the 'Query method' for the module can be changed to 'From Joomla'.
+:point_right: Alternatively, the 'Query method' for the module can be changed to 'From Joomla'.
+
+***
+
 </details>
 
 <details>
   <summary>RuntimeException Connection timed out</summary>
+
+***
 
 A maximum of three seconds is allowed for retrieving a quote. If the time is exceeded, an error message is displayed, such as
 ```
 RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat-service.de/v1/quote_html?contentOnly=true"
 ```
 :point_right: This could occur with a very poor network connection. If the service is really unavailable, please create a ticket.
+
+***
+
 </details>
 
 ## Tickets
