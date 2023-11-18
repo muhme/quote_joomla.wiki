@@ -29,7 +29,7 @@ Mit den Basisoptionen des Moduls ist es möglich, die angezeigten Zitate:
 
 Benutzer sind hierbei die Login-Namen der Mitglieder, die die Zitate erstellt haben. Damit sind z.B. die selbst erstellten Zitate wählbar.
 
-Die Auswahl `*` steht jeweils für alle Zitate.
+Die Auswahl `*` steht jeweils für alle Autoren, alle Kategories und für alle Benutzer.
 
 Bei der Sprache des Zitates gibt es drei grundlegende Wahlmöglichkeiten.
 * `Deutsch` – als Beispiel für eine konkrete Sprache.
