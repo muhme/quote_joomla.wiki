@@ -51,7 +51,7 @@ Dado que el método de consulta asíncrono obtiene la cita después de que la p�
 > [!TIP]
 > O el módulo se coloca en la parte inferior de la página.
 
-### Estilo
+## Estilo
 
 La cita mostrada puede personalizarse mediante hojas de Cascading Style Sheets  (CSS). El elemento DIV de la clase `quote` encierra toda la cita, donde, por ejemplo, puede establecerse un borde. Contiene dos elementos DIV de las clases `quotation` para la cita y `source` para el autor y la fuente. El siguiente ejemplo elimina la decoración estándar del enlace (subrayado), pone la cita en fuente negra y más grande de lo normal. La fuente (con o sin enlace) se muestra en gris:
 
