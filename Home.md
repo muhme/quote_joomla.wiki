@@ -1,9 +1,9 @@
 # Joomla Module zitat-service.de 🇬🇧
 
-The Joomla module displays a random quote from the collection of the user community [www.zitat-service.de](https://www.zitat-service.de/en). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertisements.
+The Joomla module displays a random quote from the collection of the user community [www.zitat-service.de/en/](https://www.zitat-service.de/en/). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertisements.
 
 > [!NOTE]
-> There is a Joomla 5 demo site for the module: [joomla.zitat-service.de](https://joomla.zitat-service.de/index.php/en/)
+> There is a Joomla 5 demo site for the module: [joomla.zitat-service.de/en/](https://joomla.zitat-service.de/index.php/en/)
 
 ## Installation
 
