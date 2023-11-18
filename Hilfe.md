@@ -1,11 +1,12 @@
 # Joomla-Modul zitat-service.de 🇩🇪
-Das Joomla-Modul zeigt ein zufälliges Zitat aus der Sammlung der Benutzergemeinschaft [www.zitat-service.de](https://www.zitat-service.de/de) an. Die Auswahl der Zitate kann eingeschränkt werden. Auf eine der fünf Sprachen, einen der über 500 Autoren, eine der über 500 Kategorien oder aus den selbst eingestellten Zitaten. Wir sind seit 2007 Kosten- und Werbefrei Online.
+Das Joomla-Modul zeigt ein zufälliges Zitat aus der Sammlung der Benutzergemeinschaft [www.zitat-service.de](https://www.zitat-service.de/de) an. Die Auswahl der Zitate kann eingeschränkt werden auf eine der fünf Sprachen, einen der über 500 Autoren, eine der über 500 Kategorien oder auf die selbst eingestellten Zitate. Wir sind seit 2007 kosten- und werbefrei online.
 
-Demo-Seite: [https://joomla.zitat-service.de/index.php/de/](https://joomla.zitat-service.de/index.php/de/)
+> [!NOTE]
+> Es gibt eine Joomla 5 Demo-Seite: [https://joomla.zitat-service.de/index.php/de/](https://joomla.zitat-service.de/index.php/de/)
 
 ## Installation
-Das Joomla-Modul unterstützt die Joomla-Versionen 3, 4 und 5. Für die Installation im Joomla Backend als Administrator:
-* das Modul mod_zitat_service_de über `Erweiterungen installieren` mit `von URL installieren`: https://github.com/muhme/quote_joomla/blob/development/dist/mod_zitat_service_de_2.0.1.zip,
+Das Joomla-Modul `zitat-service.de` unterstützt Joomla in den Versionen 3, 4 und 5. Für die Installation im Joomla Backend als Administrator:
+* das Modul mod_zitat_service_de über `Erweiterungen installieren` mit `von URL installieren`: https://github.com/muhme/quote_joomla/blob/development/dist/mod_zitat_service_de_2.0.1.zip
 
 ## Konfiguration
 
@@ -19,9 +20,9 @@ Wie bei jedem neu installierten Joomla-Modul ist eine erste Konfiguration nötig
 > Kurze Hinweise an den Eingabefeldern werden mit `Inline-Hilfe umschalten` eingeblendet.
 
 ### Modul-Parameter
-Mit den Basisoptionen des Moduls ist es möglich die angezeigten Zitate:
+Mit den Basisoptionen des Moduls ist es möglich, die angezeigten Zitate:
 * auf einen `Autor` (z.B. Goethe),
-* eine `Kategorie` (z.B. Fussball) oder
+* eine `Kategorie` (z.B. Fußball) oder
 * einen `Benutzer` einzuschränken.
 
 Benutzer sind hierbei die Login-Namen der Mitglieder, die die Zitate erstellt haben. Damit können z.B. nur selbst eingestellte Zitate gewählt werden.
@@ -30,16 +31,16 @@ Die Auswahl `*` steht jeweils für alle Zitate.
 
 Bei der Sprache des Zitates gibt es drei grundlegende Wahlmöglichkeiten.
 * `Deutsch` – als Beispiel für eine konkrete Sprache.
-* `frontend` – für Zitate, in der von Joomla verwendeten Sprache. Wenn eine Sprache nicht unterstützt ist, dann wird Englisch genommen.
+* `frontend` – für Zitate in der von Joomla verwendeten Sprache. Ist eine Sprache nicht unterstützt, dann wird Englisch genommen.
 * `all` – um Zitate aus allen Sprachen anzuzeigen.
 
 ### Erweiterte Modul-Parameter
 
 Der Reiter `Erweitert` ermöglicht zusätzliche Anpassungen.
 
-Die Zitate sind verlinkt und wenn vorhanden, dann sind auch der Autor und die Quelle verlinkt. Diese Links öffnen sich im gleichen Browserfenster/Tab. Wenn sich die Links in einem anderen Browserfenster/Tab öffnen sollen, dann ist ein Name, wie z.B. `quote_links` in `Vorgabe für HTML-Links` einzutragen.
+Die Zitate sind verlinkt, und wenn vorhanden, dann sind auch der Autor und die Quelle verlinkt. Diese Links öffnen sich im gleichen Browserfenster/Tab. Wenn sich die Links in einem anderen Browserfenster/Tab öffnen sollen, dann ist ein Name, wie z.B. `quote_links` in `Vorgabe für HTML-Links` einzutragen.
 
-Mit der `Abfragemethode` wird eingestellt, wie das Zitat geholt wird. Die empfohlende Abfragemethode ist `Asynchron mit JavaScript im Web-Browser`. Das Zitat wird parallel zum Seitenaufbau geholt und der Seitenaufbau beschleunigt. Bei der Abfragemethode `Aus Joomla` wird das Zitat zusammen mit dem Seitenaufbau geholt. Ein Vorteil ist hier, dass damit das Modul mehrfach auf einer Seite eingebunden werden kann. 
+Mit der `Abfragemethode` wird eingestellt, wie das Zitat geholt wird. Die empfohlende Abfragemethode ist `Asynchron mit JavaScript im Web-Browser`. Dabei wird das Zitat parallel zum Seitenaufbau geholt und beschleunigt so den Seitenaufbau. Dagegen wird bei der Abfragemethode `Aus Joomla` das Zitat zusammen mit dem Seitenaufbau geholt. Ein Vorteil ist hier, dass damit das Modul mehrfach auf einer Seite eingebunden werden kann. 
 
 Da bei der asynchronen Abfragemethode das Zitat geholt wird, nachdem die Seite schon aufgebaut wurde, können nachfolgende Module _springen_. Das Modul sollte daher das letzte Modul in einer Reihe sein (damit nach unten Platz ist) oder ein horizontaler Platz freigehalten werden. Dazu kann die minimale Höhe des Moduls mit dem Parameter `Höhe` angegeben werden. Eine minimale Höhe wird z.B. mit `20ex` oder `200px` angegeben. Zum Testen der Höhe ist die Kategorie `WebDesignTest` gut geeignet, da sie die kürzesten und längsten Zitate enthält.
 
@@ -52,7 +53,7 @@ Die Darstellung des Zitats kann per Cascading Style Sheets (CSS) angepasst werde
 
 <img width="200" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/7d71022a-2ed3-448f-9f28-82034429701c">
 
-Dazu im Verzeichnis `CSS` des genutzten Templates eine neue `Neue Datei` erstellen:
+Dazu im Verzeichnis `CSS` des genutzten Templates eine `Neue Datei` erstellen:
 ```CSS
 div.quote * a {
   text-decoration:none;
