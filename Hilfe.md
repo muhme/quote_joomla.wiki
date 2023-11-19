@@ -139,6 +139,17 @@ RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat
 
 </details>
 
+<details>
+    <summary>Error: Invalid data "Goethe" for parameter "authorId".</summary>
+
+Old plugins (version < 2.0.0) were using names and this is no more working if update the plugin: 
+```
+Error: Invalid data "Goethe" for parameter "authorId". "https://api.zitat-service.de/v1/quote_html?contentOnly=true&V_2.0.1_A&language=en&authorId=Goethe"
+````
+
+:point_right: After plugin update, you have to select the parameters once again to change from names to unique IDs.
+</details>
+
 ## Tickets
 
 Ist ein Fehler vorhanden oder wird eine Verbesserung benötigt? Bitte erstelle ein GitHub-Ticket. :+1:
