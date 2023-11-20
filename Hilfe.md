@@ -147,7 +147,7 @@ Alte Plugins (Versionen < 2.0.0) verwendeten Namen für konfigurierte Parameter,
 Error: Invalid data "Goethe" for parameter "authorId". "https://api.zitat-service.de/v1/quote_html?contentOnly=true&authorId=Goethe"
 ````
 
-:point_right: Nach der Aktualisierung des Plugins (Versionen >= 2.0.0) müssen einmalig Parameter (Autor, Kategorie und Benutzer) neu gesetzt werden, um auf die eindeutigen IDs umzustellen.
+:point_right: Nach dem Update des Plugins auf eine Version ab 2.0.0 müssen gespeicherte Parameter wie Autor, Kategorie und Benutzer einmalig neu ausgewählt werden, um auf die eindeutigen IDs umzustellen.
 </details>
 
 ## Tickets
