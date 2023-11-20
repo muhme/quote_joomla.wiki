@@ -144,7 +144,7 @@ RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat
 
 Alte Plugins (Versionen < 2.0.0) verwendeten Namen für konfigurierte Parameter, aber diese funktionieren nicht mehr nach einem Plugin-Update. Im folgenden Beispiel war `Goethe` als Author gespeichert:
 ```
-Error: Invalid data "Goethe" for parameter "authorId". "https://api.zitat-service.de/v1/quote_html?contentOnly=true&V_2.0.1_A&language=en&authorId=Goethe"
+Error: Invalid data "Goethe" for parameter "authorId". "https://api.zitat-service.de/v1/quote_html?contentOnly=true&authorId=Goethe"
 ````
 
 :point_right: Nach der Aktualisierung des Plugins (Versionen >= 2.0.0) müssen einmalig Parameter (Autor, Kategorie und Benutzer) neu gesetzt werden, um auf die eindeutigen IDs umzustellen.
