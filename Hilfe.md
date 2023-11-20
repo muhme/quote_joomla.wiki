@@ -142,7 +142,7 @@ RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat
 <details>
     <summary>Error: Invalid data "Goethe" for parameter "authorId".</summary>
 
-In älteren Plugin-Versionen (vor 2.0.0) wurden Namen für konfigurierte Parameter verwendet, die jedoch nach einem Update des Plugins nicht mehr funktionieren. Im folgenden Beispiel war `Goethe` als Author gespeichert:
+In älteren Plugin-Versionen (vor 2.0.0) wurden Namen für konfigurierte Parameter verwendet, die jedoch nach einem Update des Plugins nicht mehr funktionieren. Im folgenden Beispiel war `Goethe` als Autor gespeichert:
 ```
 Error: Invalid data "Goethe" for parameter "authorId". "https://api.zitat-service.de/v1/quote_html?contentOnly=true&authorId=Goethe"
 ````
