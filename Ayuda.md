@@ -142,6 +142,17 @@ RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat
 
 </details>
 
+<details>
+    <summary>Invalid data "Goethe" for parameter "authorId".</summary>
+
+En versiones antiguas del plugin (anteriores a la 2.0.0), se utilizaban nombres para los parámetros configurados, pero éstos ya no funcionan tras una actualización del plugin. En el siguiente ejemplo, `Goethe` se guardó como autor:
+```
+Error: Datos no válidos "Goethe" para el parámetro "authorId". "https://api.zitat-service.de/v1/quote_html?contentOnly=true&authorId=Goethe"
+```
+
+:point_right: Tras actualizar el plugin a una versión a partir de la 2.0.0, los parámetros guardados como autor, categoría y usuario deben volver a seleccionarse una vez para cambiar a los ID únicos.
+</details>
+
 ## Tickets
 
 ¿Hay algún error o se necesita alguna mejora? Por favor, cree un GitHub [Ticket](https://github.com/muhme/quote_joomla/issues). :+1:
