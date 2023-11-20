@@ -143,7 +143,7 @@ RuntimeException Connection timed out after 3000 milliseconds "https://api.zitat
 </details>
 
 <details>
-    <summary>Invalid data "Goethe" for parameter "authorId".</summary>
+    <summary>Invalid data "Goethe" for parameter "authorId"</summary>
 
 En versiones antiguas del plugin (anteriores a la 2.0.0), se utilizaban nombres para los parámetros configurados, pero éstos ya no funcionan tras una actualización del plugin. En el siguiente ejemplo, `Goethe` se guardó como autor:
 ```
