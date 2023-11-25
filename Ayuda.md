@@ -7,8 +7,9 @@ El módulo Joomla muestra una cita aleatoria de la colección de la comunidad de
 
 ## Instalación
 
-El módulo Joomla `zitat-service.de` es compatible con las versiones 3, 4 y 5 de Joomla. Para la instalación en el backend de Joomla como administrador:
-* instale el módulo mod_zitat_service_de a través de `Extensiones: Instalar` con `Instalar desde URL`: https://github.com/muhme/quote_joomla/releases/download/2.0.2/mod_zitat_service_de_2.0.2.zip
+El módulo Joomla `zitat-service.de` es compatible con las versiones 3, 4 y 5 de Joomla. El módulo se puede instalar en el backend de Joomla como administrador a través de `Instalar extensiones`:
+* desde el Joomla! Extensions Directory™ (JED) con `Instalar desde la web` y buscar [Zitat](https://extensions.joomla.org/extension/zitat-service-de/) (recomendado)
+* o directamente con `Instalar desde URL`: https://github.com/muhme/quote_joomla/releases/download/2.0.2/mod_zitat_service_de_2.0.2.zip
 
 ## Configuración
 
