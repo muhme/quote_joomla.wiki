@@ -5,9 +5,9 @@ Das Joomla-Modul zeigt ein zufälliges Zitat aus der Sammlung der Benutzergemein
 > Es gibt eine Joomla 5 Demo-Seite für das Modul: [joomla.zitat-service.de](https://joomla.zitat-service.de/index.php/de/)
 
 ## Installation
-Das Joomla-Modul `zitat-service.de` unterstützt Joomla in den Versionen 3, 4 und 5. Die Installation des Moduls kann im Joomla Backend als Administrator:
-* aus dem Joomla! Extensions Directory™ (JED) über `Erweiterungen installieren` mit `Aus Webkatalog installieren` und Suche nach [Zitat](https://extensions.joomla.org/extension/zitat-service-de/) erfolgen (empfohlen)
-* oder direkt über `Erweiterungen installieren` mit `von URL installieren`: https://github.com/muhme/quote_joomla/releases/download/2.0.2/mod_zitat_service_de_2.0.2.zip
+Das Joomla-Modul `zitat-service.de` unterstützt Joomla in den Versionen 3, 4 und 5. Die Installation des Moduls erfolgt im Joomla Backend als Administrator mit `Erweiterungen installieren`:
+* aus dem Joomla! Extensions Directory™ (JED)  mit `Aus Webkatalog installieren` und der Suche nach [Zitat](https://extensions.joomla.org/extension/zitat-service-de/) erfolgen (empfohlen)
+* oder direkt `von URL installieren`: https://github.com/muhme/quote_joomla/releases/download/2.0.2/mod_zitat_service_de_2.0.2.zip
 
 ## Konfiguration
 
