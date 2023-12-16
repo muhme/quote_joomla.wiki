@@ -70,11 +70,15 @@ div.quote div.source, div.quote div.source a {
 
 ## Beispiele im Internet
 
-Zitate in englischer Sprache, eingefärbt im Stil der Website auf [digitalflem.com](https://www.digitalflem.com/):
+### Zitate in deutscher Sprache
+* https://samariter-niedergoesgen.ch
+
+### Zitate in englischer Sprache
+* eingefärbt im Stil der Website auf [digitalflem.com](https://www.digitalflem.com/):
 
 <img width="300" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1">
 
-Stand: 17. November 2023
+Stand: 16. Dezember 2023
 
 ## Fehlersituationen
 
