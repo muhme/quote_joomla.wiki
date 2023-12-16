@@ -73,11 +73,15 @@ div.quote div.source, div.quote div.source a {
 
 ## Ejemplos en Internet
 
-Citas en inglés, estilizadas para que coincidan con el tema del sitio web en [digitalflem.com](https://www.digitalflem.com/):
+### Citas en alemán
+* https://samariter-niedergoesgen.ch
+
+Citas en inglés
+* estilizadas para que coincidan con el tema del sitio web en [digitalflem.com](https://www.digitalflem.com/):
 
 <img width="300" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1">
 
-A partir del: 17 de noviembre de 2023
+A partir del: 16 de diciembre de 2023
 
 ## Situaciones de error
 
