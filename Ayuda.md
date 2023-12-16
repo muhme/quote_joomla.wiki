@@ -76,7 +76,7 @@ div.quote div.source, div.quote div.source a {
 ### Citas en alemán
 * https://samariter-niedergoesgen.ch
 
-Citas en inglés
+### Citas en inglés
 * estilizadas para que coincidan con el tema del sitio web en [digitalflem.com](https://www.digitalflem.com/):
 
 <img width="300" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1">
