@@ -71,11 +71,15 @@ div.quote div.source, div.quote div.source a {
 
 ## Examples on the Internet
 
-Quotes in English, styled to match the website's theme on [digitalflem.com](https://www.digitalflem.com/):
+### Quotes in German
+* https://samariter-niedergoesgen.ch
+
+### Quotes in English
+* styled to match the website's theme on [digitalflem.com](https://www.digitalflem.com/):
 
 <img width="300" alt="styled" src="https://github.com/muhme/quote_joomla/assets/25269712/05627eed-e423-45aa-90b1-c1f0352235d1">
 
-As of: 17 November 2023
+As of: 16 December 2023
 
 ## Error Situations
 
