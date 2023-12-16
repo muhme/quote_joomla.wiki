@@ -162,4 +162,4 @@ Error: Invalid data "Goethe" for parameter "authorId". "https://api.zitat-servic
 
 ## Tickets
 
-Ist ein Fehler vorhanden oder wird eine Verbesserung benötigt? Bitte erstelle ein GitHub-Ticket. :+1:
+Ist ein Fehler vorhanden oder wird eine Verbesserung benötigt? Bitte erstelle ein GitHub-[Ticket](https://github.com/muhme/quote_joomla/issues). :+1:
