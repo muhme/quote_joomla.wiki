@@ -1,4 +1,5 @@
-# Joomla-Modul zitat-service.de 🇩🇪
+# Joomla-Modul zitat-service.de <img src="https://github.com/muhme/quote_joomla/blob/main/images/de.svg" width="40" alt="Deutsche Fahne">
+
 Das Joomla-Modul zeigt ein zufälliges Zitat aus der Sammlung der Benutzergemeinschaft [www.zitat-service.de](https://www.zitat-service.de/de/) an. Die Auswahl der Zitate kann eingeschränkt werden auf eine der fünf Sprachen, einen der über 500 Autoren, eine der über 500 Kategorien oder auf die selbst eingestellten Zitate. Wir sind seit 2007 kosten- und werbefrei online.
 
 > [!NOTE]
