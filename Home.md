@@ -1,4 +1,4 @@
-# Joomla Module zitat-service.de 🇬🇧
+# Joomla Module zitat-service.de <img src="https://github.com/muhme/quote_joomla/blob/main/images/gb.svg" width="40" alt="Flag of the United Kingdom">
 
 The Joomla module displays a random quote from the collection of the user community [www.zitat-service.de/en/](https://www.zitat-service.de/en/). The selection of quotes can be limited to one of the five languages, one of the over 500 authors, one of the over 500 categories, or the quotes set by the users themselves. We have been online since 2007, free of charge and without advertisements.
 
