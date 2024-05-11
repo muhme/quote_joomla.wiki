@@ -11,6 +11,11 @@ The Joomla module `zitat-service.de` supports Joomla versions 3, 4, and 5. The m
 * from the Joomla! Extensions Directory™ (JED) with `Install from Web` and search for [Zitat](https://extensions.joomla.org/extension/zitat-service-de/) (recommended)
 * or directly with `Install from URL`: https://github.com/muhme/quote_joomla/releases/download/2.0.3/mod_zitat_service_de_2.0.3.zip
 
+## Configuration
+
+> [!NOTE]
+> If the Firefox browser is used for the configuration under Microsoft Windows, the UTF-8 country flags are also displayed in the language selection.
+
 ### Basic Configuration
 
 As with any newly installed Joomla module, an initial configuration is necessary to make the module visible. As a Joomla administrator, navigate to `System` | `Site Modules` | `zitat-service.de`:
