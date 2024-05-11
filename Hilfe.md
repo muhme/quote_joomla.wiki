@@ -13,7 +13,7 @@ Das Joomla-Modul `zitat-service.de` unterstützt Joomla in den Versionen 3, 4 un
 ## Konfiguration
 
 > [!NOTE]
-> Wird für die Konfiguration unter Microsoft Windows der Firefox-Browser erwendet, werden in der Sprachauswahl auch die UTF-8 Länderflaggen angezeigt.
+> Wird für die Konfiguration unter Microsoft Windows der Firefox-Browser verwendet, werden in der Sprachauswahl auch die UTF-8 Länderflaggen angezeigt.
 
 ### Basis-Konfiguration
 
