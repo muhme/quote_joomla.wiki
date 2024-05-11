@@ -13,6 +13,9 @@ El módulo Joomla `zitat-service.de` es compatible con las versiones 3, 4 y 5 de
 
 ## Configuración
 
+> [!NOTE]
+> Si se utiliza el navegador Firefox para la configuración en Microsoft Windows, las banderas de país UTF-8 también se muestran en la selección de idioma.
+
 ### Configuración Básica
 
 Como con cualquier módulo Joomla recién instalado, es necesaria una configuración inicial para que el módulo sea visible. Como administrador de Joomla, vaya a `Sistema` | `Módulos del sitio` | `zitat-service.de`:
