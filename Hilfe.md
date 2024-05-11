@@ -12,6 +12,9 @@ Das Joomla-Modul `zitat-service.de` unterstützt Joomla in den Versionen 3, 4 un
 
 ## Konfiguration
 
+> [!NOTE]
+> Wird für die Konfiguration unter Microsoft Windows der Firefox-Browser erwendet, werden in der Sprachauswahl auch die UTF-8 Länderflaggen angezeigt.
+
 ### Basis-Konfiguration
 
 Wie bei jedem neu installierten Joomla-Modul ist eine erste Konfiguration nötig, damit dass Modul sichtbar wird. Als Joomla-Administrator unter `System` | `Site Module` | `zitat-service.de`:
