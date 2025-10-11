@@ -7,7 +7,7 @@ The Joomla module displays a random quote from the collection of the user commun
 
 ## Installation
 
-The Joomla module `zitat-service.de` supports Joomla versions 3, 4, and 5. The module can be installed in the Joomla backend as administrator via `Install Extensions`:
+The Joomla module `zitat-service.de` supports Joomla versions 3, 4, 5 and 6. The module can be installed in the Joomla backend as administrator via `Install Extensions`:
 * from the Joomla! Extensions Directory™ (JED) with `Install from Web` and search for [Zitat](https://extensions.joomla.org/extension/zitat-service-de/) (recommended)
 * or directly with `Install from URL`: https://github.com/muhme/quote_joomla/releases/download/2.0.3/mod_zitat_service_de_2.0.3.zip
 
